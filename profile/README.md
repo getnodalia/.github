@@ -182,6 +182,14 @@ Whether you are a developer, designer, engineer or simply someone interested in 
 
 Development status, contribution requirements and licensing may vary between projects. Refer to each repository for details.
 
+## Contact
+
+[General enquiries](mailto:hello@getnodalia.com) · [Support](mailto:support@getnodalia.com) · [Security](mailto:security@getnodalia.com) · [Press](mailto:press@getnodalia.com)
+
+[Partnerships](mailto:partnerships@getnodalia.com) · [Sponsorship](mailto:sponsors@getnodalia.com) · [Research](mailto:research@getnodalia.com) · [Aerospace](mailto:aerospace@getnodalia.com)
+
+Founder · [Daniel Miguel Tejedor](mailto:daniel@getnodalia.com)
+
 ---
 
 <div align="center">
