@@ -33,6 +33,8 @@ Our applications are built as independent products, with cross-platform compatib
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/apps/nodalix.png" alt="" height="48">
+
 ### [Nodalix OS](https://github.com/getnodalia/nodalix-os)
 
 A modern Linux desktop designed for everyday computing, gaming, productivity and software development.
@@ -43,6 +45,8 @@ A cohesive environment where performance and native integration come together.
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/apps/lumbre.png" alt="" height="48">
 
 ### [Lumbre](https://github.com/getnodalia/lumbre)
 
@@ -57,6 +61,8 @@ An assistant focused on efficiency, accessibility and user control.
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/apps/vortia.png" alt="" height="48">
+
 ### [Vortia](https://github.com/getnodalia/vortia)
 
 Open-source computational engineering software focused on fluid dynamics and numerical simulation.
@@ -67,6 +73,8 @@ Developing accessible tools for demanding engineering workflows.
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/apps/vinilo.png" alt="" height="48">
 
 ### [Vinilo](https://github.com/getnodalia/vinilo)
 
@@ -79,6 +87,8 @@ A thoughtfully designed music application bringing together native interfaces an
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/apps/lienzo.png" alt="" height="48">
+
 ### [Lienzo](https://github.com/getnodalia/lienzo)
 
 Creative software for image editing and professional workflows, with an emphasis on performance and interoperability.
@@ -87,6 +97,8 @@ Creative software for image editing and professional workflows, with an emphasis
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/apps/pluma.png" alt="" height="48">
 
 ### [Pluma](https://github.com/getnodalia/pluma)
 
@@ -99,6 +111,8 @@ Vector graphics software designed for creative work, precise editing and accessi
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/apps/forja.png" alt="" height="48">
+
 ### [Forja](https://github.com/getnodalia/forja)
 
 Computer-aided design tools exploring accessible, open engineering and technical workflows.
@@ -107,6 +121,8 @@ Computer-aided design tools exploring accessible, open engineering and technical
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/apps/nodalia.png" alt="" height="48">
 
 ### [Explore the ecosystem](https://github.com/orgs/getnodalia/repositories)
 
