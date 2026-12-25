@@ -164,6 +164,14 @@ Our goal is to make powerful software available across Linux, macOS and Windows 
 
 ---
 
+## Nodalia Development Fund
+
+The fund supports the maintenance, testing and distribution of Nodalia's open-source software. Every app and its features remain free to use. Contributions are voluntary and support the work of the project as a whole.
+
+[About the Nodalia Development Fund](https://getnodalia.com/sponsor/)
+
+---
+
 ## Technologies & engineering
 
 <div align="center">
