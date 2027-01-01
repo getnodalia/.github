@@ -1,13 +1,12 @@
+<p align="center">
+  <a href="https://getnodalia.com">
+    <img src="assets/nodalia-cristal.png" width="100%" alt="Nodalia — Tecnología con oficio.">
+  </a>
+</p>
 
 <div align="center">
 
-<img src="assets/nodalia-logo.png" alt="Nodalia" width="290">
-
-<h3>Technology built with purpose.</h3>
-
-<p>Independent software. Thoughtful design. Built for everyone.</p>
-
-<a href="https://getnodalia.com"><img src="https://img.shields.io/badge/Website-18181B?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>&nbsp;&nbsp;<a href="https://github.com/orgs/getnodalia/repositories"><img src="https://img.shields.io/badge/Explore_Projects-18181B?style=flat-square&logo=github&logoColor=white" alt="Explore Projects"></a>
+**[Website](https://getnodalia.com)** · **[Explore projects](https://github.com/orgs/getnodalia/repositories)** · **[Contact](#contact)**
 
 </div>
 
@@ -122,7 +121,10 @@ Computer-aided design tools exploring accessible, open engineering and technical
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/apps/nodalia.png" alt="" height="48">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apps/nodalia.png">
+  <img src="assets/apps/nodalia-light.png" alt="" width="48" height="48">
+</picture>
 
 ### [Explore the ecosystem](https://github.com/orgs/getnodalia/repositories)
 
@@ -210,9 +212,12 @@ Founder · [Daniel Miguel Tejedor](mailto:daniel@getnodalia.com)
 
 <div align="center">
 
-### Technology built with purpose.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nodalia-logo.png">
+  <img src="assets/nodalia-logo-black.png" alt="Nodalia" width="164">
+</picture>
 
-**Building software that respects people, hardware and ideas.**
+**Technology built with purpose.**
 
 Made with care in Spain.
 
